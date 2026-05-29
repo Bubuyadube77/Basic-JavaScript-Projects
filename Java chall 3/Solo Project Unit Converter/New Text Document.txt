@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css" />
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <div id="container">
+            <div id="info-input">
+                <div>
+                    <h1>Metric/Imperial Unit Conversion</h1>
+                </div>
+                <input type="text" id="input-el">
+                <button id="convert-btn">Convert</button>
+            </div>
+            <div id="info-output">
+                <div>
+                    <h2>Length (Metre/Feet)</h2>
+                    <p></p>
+                </div>
+                <div>
+                    <h2>Volume (Litres/Gallons)</h2>
+                    <p></p>
+                </div>
+                <div>
+                    <h2>Mass (Kilograms/Pounds)</h2>
+                    <p></p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+body {
+    text-align: center;
+    background: goldenrod;
+}
+
+
+#container {
+    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+}
+
+#info-input {
+    background-color: blueviolet;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 250px;
+    border-radius: 10px;
+    margin-bottom: 0;
+}
+
+#info-output {
+    margin-top: 0;
+    background-color: rgb(210, 85, 85);
+    height: 400px;
+}
+
+button {
+    margin-bottom: 30px;
+    margin-top: 30px;
+    width: 80px;
+    padding: 5px 0px;
+    border: none;
+    border-radius: 5px;
+}
+
+input {
+    margin-top: 20px;
+    width: 70px;
+    height: 70px;
+    text-align: center;
+    border-radius: 5px;
+    border: none;
+}
+
+
+
+
+<div class="conversion-area" id="length-converter">
+                    <h3></h3>
+                    <p></p>
+                </div>
+                <div class="conversion-area" id="volume-converter">
+                    <h3></h3>
+                    <p></p>
+                </div>
+                <div class="conversion-area" id="mass-converter">
+                    <h3></h3>
+                    <p></p>
+                </div> 
+
+
+

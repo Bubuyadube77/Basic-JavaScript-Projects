@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css" />
+    </head>
+    <body>
+        <div class="container">
+
+            <div id="input-field">
+                <h1>Metric/Imperial Unit Converter</h1>
+                <div class="data-point">
+                    <input id="data-entry" type="text" placeholder="0">
+                    <button id="convert-btn">Convert</button>
+                </div>
+            </div>
+            <div id="output-field">
+                <div class="conversion-area" id="length-converter">
+                    <h3>Length (Metres/Feet)</h3>
+                    <p id="length">0 metres = 0.000 feet | 0 feet = 0.000 metres</p>
+                </div>
+                <div class="conversion-area" id="volume-converter">
+                    <h3>Volume (Litres/Gallons)</h3>
+                    <p id="volume">0 litres = 0.000 gallons | 0 gallons = 0.000 litres</p>
+                </div>
+                <div class="conversion-area" id="mass-converter">
+                    <h3>Mass (Kilograms/Pounds)</h3>
+                    <p id="mass">0 kilograms = 0.000 pounds | 0 pounds = 0.000 kilograms</p>
+                </div>       
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>

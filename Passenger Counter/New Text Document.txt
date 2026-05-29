@@ -1,0 +1,37 @@
+let plusOneA = document.getElementById("home-score")
+let plusTwoA = document.getElementById("home-score")
+let plusThreeA = document.getElementById("home-score")
+let plusOneB = document.getElementById("guest-score")
+let plusTwoB = document.getElementById("guest-score")
+let plusThreeB = document.getElementById("guest-score")
+
+
+function plus1H() {
+    countH += 1
+    document.getElementById("home-score").textContent = countH
+}
+
+function plus1G() {
+    countG += 1
+    document.getElementById("guest-score").textContent = countG
+}
+
+function plus2H() {
+    countH += 2
+    document.getElementById("home-score").textContent = countH
+}
+
+function plus2G() {
+    countG += 2
+    document.getElementById("guest-score").textContent = countG
+}
+
+function plus3G() {
+    countG += 3
+    document.getElementById("guest-score").textContent = countG
+}
+
+function plus3H() {
+    countH += 3
+    document.getElementById("home-score").textContent = countH
+}

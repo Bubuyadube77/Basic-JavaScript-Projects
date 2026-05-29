@@ -1,0 +1,24 @@
+<div>
+                    <p class="score" id="home-score"></p>
+                </div>
+                <div>
+                    <button class="score-btn" id="plus3-btn" onclick="plus3()">+3</button>
+                    <button class="score-btn" id="plus2-btn" onclick="plus2()">+2</button>
+                    <button class="score-btn" id="plus1-btn" onclick="plus1()">+ 1</button>
+                </div>
+
+.score {
+    background: black;
+    width: 250px;
+    height: 250px;
+}
+
+.score-btn {
+    background: #023047;
+    border: 1px solid white;
+    font-family: "Digital";
+    color: white;
+    font-size: xx-large;
+    padding: 5px 10px;
+}
+
